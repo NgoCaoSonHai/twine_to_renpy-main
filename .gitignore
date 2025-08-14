@@ -1,0 +1,10 @@
+.vscode/*
+config.json
+*.pyc
+__pycache__
+.git
+.vscode
+build
+dist
+*.egg-info
+*.spec

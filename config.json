@@ -1,0 +1,37 @@
+{
+    "html_path": "",
+    "script_dir": "",
+    "default_replace": [
+        {
+            "\t": "    "
+        },
+        {
+            "\n": "\n    "
+        }
+    ],
+    "custom_replace": [
+        {
+            "\u201c": "\""
+        },
+        {
+            "\u201d": "\""
+        },
+        {
+            "\u2019": "\\'"
+        },
+        {
+            "Double-click this passage to edit it.": "pass"
+        }
+    ],
+    "twine_mode": 0,
+    "start_name": "start",
+    "doc_break": "doc_break",
+    "char_def": true,
+    "var_def": true,
+    "var_mode": 1,
+    "bool_default": false,
+    "num_default": 0,
+    "str_default": 1,
+    "number_mode": 0,
+    "number_start_str": "label_"
+}
